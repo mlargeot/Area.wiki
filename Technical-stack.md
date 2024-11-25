@@ -25,7 +25,7 @@ We plan to integrate with the following services to enable automations:
 - **GitHub**: Managing issues, pull requests, and synchronizing with workflows.  
 - **Google**: Integration with Google Sheets, Calendar, and Gmail.  
 - **Facebook**: Automations for pages and posts.  
-- **Android (mobile app only)**: Native notifications and integration with system-specific actions.  
+- X**Android (mobile app only)**: Native notifications and integration with system-specific actions.
 
 ### Conclusion  
 These technologies provide a solid foundation for developing an IFTTT-like platform, thanks to their flexibility, active communities, and extensive libraries that simplify integration with third-party services.  
