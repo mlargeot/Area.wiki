@@ -17,6 +17,7 @@ NestJS is a modern, extensible framework perfect for building robust APIs for co
 Tamagui enables the creation of high-performance, shared interfaces between web and mobile platforms.  
 - **Advantages**: Rapid development of modern, unified interfaces with a single codebase.  
 - **Available Packages**: Seamless integration with React Native for Android and React for the web.  
+- **Easy graphics**: Its easy to make things good and clean.
 
 ### Targeted Services  
 We plan to integrate with the following services to enable automations:  
