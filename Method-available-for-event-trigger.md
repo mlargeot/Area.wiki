@@ -57,9 +57,7 @@ Service Support for Different Methods:
 
 2. **Streaming Support**:
    - Discord (WebSocket)
-   - Twitter (Streaming API)
-   - Slack (RTM API)
-   - Some cryptocurrency exchanges
+
 
 3. **REST API Only** (need polling):
    - Many simpler services
