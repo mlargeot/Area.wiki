@@ -3,7 +3,7 @@
 For our project, which aims to replicate the functionalities of **IFTTT** with a web and mobile application, we have selected the following technologies:  
 
 ### 1. **MongoDB** (NoSQL Database)  
-MongoDB is ideal for storing unstructured data and managing complex relationships, such as those between triggers and actions in IFTTT-like workflows.  
+MongoDB is ideal for storing unstructured data, such as those between triggers and actions in IFTTT-like workflows.  
 - **Scalability**: Efficient handling of large datasets, critical for integrating multiple services.  
 - **Available Packages**: Libraries like **Mongoose** simplify integration with NestJS, offering flexible data manipulation.  
 
