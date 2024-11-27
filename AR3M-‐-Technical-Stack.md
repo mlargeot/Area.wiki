@@ -36,6 +36,9 @@ Ease of Learning | Medium to easy | Medium to hard | Easy
 Key Advantages | Flexible, modular, scalable | Very robust, reliable | Extremely fast
 Limitations | Less performant for complex relations | Not suitable for dynamic schemas | Not designed for long-term storage
 
+### Final Choice - Why MongoDB
+
+Our primary motivation was to align the database choice with the existing skills within the team while meeting the technical requirements of the project. MongoDB stands out as a logical decision due to its adaptability and simplicity, making it a powerful tool to fulfill the project’s needs. By leveraging MongoDB, we minimize the risks associated with a steep learning curve or unnecessary complexity, ensuring efficiency and scalability for the project.
 
 
 ## Frontend
