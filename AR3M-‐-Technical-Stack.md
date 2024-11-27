@@ -43,7 +43,7 @@ Our primary motivation was to align the database choice with the existing skills
 
 ## Frontend
 
-| Feature         | React Native     | React            | Tamagui        | Flutter               |
+| Feature         | React Native     | React            | Flutter        | Tamgui                |
 |-----------------|------------------|------------------|----------------|-----------------------|
 | Devices         | Mobile and web   | Web              | Mobile and web | Mobile                |
 | Performance     | ok               | ok               | Excellent      | Excellent             |
