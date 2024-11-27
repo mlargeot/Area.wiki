@@ -1,0 +1,5 @@
+## localStorage :  
+```
+serverAdress  
+serverPort  
+```
