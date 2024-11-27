@@ -21,6 +21,21 @@ We chose **NestJS** because we wanted to leverage TypeScript's type system to re
 
 ## Database
 
+Criteria | MongoDB | PostgreSQL | Redis
+-- | -- | -- | --
+Type | NoSQL (document-oriented) | SQL (relational) | NoSQL (key-value)
+Data Structure | JSON/BSON (dynamic, flexible) | Relational tables | Key-value and simple structures
+Flexibility | Very high | Low (rigid schema) | Moderate (simplified design)
+Performance | Good for non-relational data | Optimized for complex relations | Ultra-fast for read/write
+Scalability | Horizontal (native sharding) | Vertical or limited extensions | Horizontal (natural)
+Use Cases | Semi-structured data, modern apps | Complex transactions, strong relations | Cache, sessions, real-time processing
+Query Complexity | Moderate (powerful aggregations) | Very high (advanced SQL, joins) | Low (simple queries)
+ACID Compliance | Partial (supports transactions) | Complete | No (except with Redis Cluster)
+Community & Support | Large and active | Very large and mature | Large and specialized
+Ease of Learning | Medium to easy | Medium to hard | Easy
+Key Advantages | Flexible, modular, scalable | Very robust, reliable | Extremely fast
+Limitations | Less performant for complex relations | Not suitable for dynamic schemas | Not designed for long-term storage
+
 
 
 ## Frontend
