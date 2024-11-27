@@ -1,1 +1,2 @@
 - [Home](https://github.com/mlargeot/Area/wiki)
+- [Technical Stack](https://github.com/mlargeot/Area/wiki)
