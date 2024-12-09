@@ -15,8 +15,8 @@
     - [Linux / macOS](#linux--macOS)
     - [Windows (Command Prompt or PowerShell)](#windows-command-prompt-or-powershell)
 - [Stop and Remove the Project](#stop-and-remove-the-project)
-    - [Linux / macOS](#linux--macOS)
-    - [Windows (Command Prompt or PowerShell)](#windows-command-prompt-or-powershell)
+    - [Linux / macOS](#linux--macOS-1)
+    - [Windows (Command Prompt or PowerShell)](#windows-command-prompt-or-powershell-1)
 
 ## Prerequisites
 
