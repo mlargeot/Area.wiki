@@ -5,10 +5,6 @@
 # Build & Run
 ## Table of content
 
-<div style="text-align:center">
-  <img src="https://github.com/user-attachments/assets/f92370ae-196c-437a-8437-972641222206" width="400" alt="logo"/>
-</div>
-
 ## Prerequisites
 
 The only prerequisites for running this project are `Docker` and `ngrok`. Please ensure both Docker and ngrok are installed on your system.
