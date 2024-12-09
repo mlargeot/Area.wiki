@@ -5,6 +5,8 @@
 # Build & Run
 ## Table of content
 
+- [Prerequisites](#prerequisites)
+
 ## Prerequisites
 
 The only prerequisites for running this project are `Docker` and `ngrok`. Please ensure both Docker and ngrok are installed on your system.
@@ -118,5 +120,3 @@ sudo docker-compose down -v
 ```powershell
 docker-compose down -v
 ```
-
-- [Prerequisites](#prerequisites)
