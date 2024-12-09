@@ -12,8 +12,11 @@
     - [Ngrok Installation](#ngrok-installation)
 - [Run the Project](#run-the-project)
     - [Setup Ngrok](#setup-ngrok)
-    - [Linux / macOS](#linux-/-macOS)
+    - [Linux / macOS](#linux--macOS)
+    - [Windows (Command Prompt or PowerShell)](#windows-command-prompt-or-powershell)
 - [Stop and Remove the Project](#stop-and-remove-the-project)
+    - [Linux / macOS](#linux--macOS)
+    - [Windows (Command Prompt or PowerShell)](#windows-command-prompt-or-powershell)
 
 ## Prerequisites
 
