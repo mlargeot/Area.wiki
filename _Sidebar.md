@@ -3,7 +3,7 @@
    - [Build & run]()
    - [Get started]()
 - [AR3M specifications]()
-   - [Technical Stack](https://github.com/mlargeot/Area/wiki/AR3M-%E2%80%90-Technical-Stack)
+   - [Technical Stack](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Technical-Stack)
    - [Accessibility]()
    - [Backend & Database]()
 - [AR3M Integration]()
