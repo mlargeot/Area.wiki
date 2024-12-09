@@ -7,7 +7,7 @@
 
 - [Prerequisites](#prerequisites)
 - [Run the Project](#run-the-project)
-- [Stop and Remove the Project](#stop_and_remove_the_project)
+- [Stop and Remove the Project](#stop-and-remove-the-project)
 
 ## Prerequisites
 
