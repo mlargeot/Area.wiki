@@ -6,7 +6,7 @@
 ## Table of content
 
 - [Prerequisites](#prerequisites)
-- [Run the Project](#run_the_project)
+- [Run the Project](#run-the-project)
 - [Stop and Remove the Project](#stop_and_remove_the_project)
 
 ## Prerequisites
