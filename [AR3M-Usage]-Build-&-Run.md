@@ -8,6 +8,7 @@
 - [Prerequisites](#prerequisites)
     - [Docker Installation on Linux](#docker-installation-on-linux)
     - [Docker Installation on Windows](#docker-installation-on-windows)
+    - [Using Curl (Alternative)](#using-curl-(alternative))
 - [Run the Project](#run-the-project)
 - [Stop and Remove the Project](#stop-and-remove-the-project)
 
