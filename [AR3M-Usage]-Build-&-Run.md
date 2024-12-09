@@ -6,6 +6,8 @@
 ## Table of content
 
 - [Prerequisites](#prerequisites)
+    - [Docker Installation on Linux](#docker-installation-on-linux)
+    - [Docker Installation on Windows](#docker-installation-on-windows)
 - [Run the Project](#run-the-project)
 - [Stop and Remove the Project](#stop-and-remove-the-project)
 
