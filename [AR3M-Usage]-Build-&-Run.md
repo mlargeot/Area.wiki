@@ -11,6 +11,8 @@
     - [Using Curl (Alternative)](#using-curl-alternative)
     - [Ngrok Installation](#ngrok-installation)
 - [Run the Project](#run-the-project)
+    - [Setup Ngrok](#setup-ngrok)
+    - [Linux / macOS](#linux-/-macOS)
 - [Stop and Remove the Project](#stop-and-remove-the-project)
 
 ## Prerequisites
