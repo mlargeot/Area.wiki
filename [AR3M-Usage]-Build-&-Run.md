@@ -133,6 +133,6 @@ docker-compose down -v
 ```
 
 ---
-Previous page: [Build & Run](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Build-&-Run)<br>
+Previous page: [Home](https://github.com/mlargeot/Area/wiki)<br>
 Next page: [Get started]()<br>
 
