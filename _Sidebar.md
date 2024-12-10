@@ -8,4 +8,4 @@
    - [Backend & Database]()
 - [AR3M Integration]()
    - [Backend]()
-   - [Frontend](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5DFrontend)
+   - [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)
