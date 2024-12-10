@@ -118,3 +118,8 @@ We plan to support authentication via:
 ### Conclusion  
 
 These technologies provide a solid foundation for developing an IFTTT-like platform, thanks to their flexibility, active communities, and extensive libraries that simplify integration with third-party services.
+
+--- 
+
+Previous page: [Get started]()<br>
+Next page: [Accessibility](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Accessibility)<br>
