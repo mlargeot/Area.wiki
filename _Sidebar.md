@@ -4,7 +4,7 @@
    - [Get started]()
 - [AR3M specifications](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Technical-Stack)
    - [Technical Stack](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Technical-Stack)
-   - [Accessibility]()
+   - [Accessibility](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Accessibility)
    - [Backend & Database]()
 - [AR3M Integration]()
    - [Backend]()
