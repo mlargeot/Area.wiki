@@ -147,5 +147,5 @@ Define the logic for your service in these files, following the patterns describ
 
 ---
 
-Previous page: [Backend & Database](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Backend-&-Database)
-Next page: [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)
+Previous page: [Backend & Database](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Backend-&-Database)<br>
+Next page: [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)<br>
