@@ -86,7 +86,24 @@ components/
    - Wrap the provider in ```_layout.tsx``` or ```index.tsx``` to make it available across the app.
    - Example:
 ```
-components/
-  hooks/
-  - useAuth.ts
+context/
+  - appletContext.tsx
+  - navigationContext.tsx
 ```
+
+5. Managing Static Assets
+   - Add images, fonts, or other media files to the ```assets/``` directory.
+   - Use appropriate folder naming for organization (e.g., ```assets/images```, ```assets/fonts```).
+   - Reference these assets in your components or pages using relative paths.
+
+# **Best Practices**
+
+1. Keep Components Reusable: Design components to be flexible and reusable across multiple pages.
+
+2. Use Context for Global State: For shared data like authentication, theme, or user settings, prefer context over props drilling.
+
+3. Encapsulate Logic in Hooks: When logic is shared between components, abstract it into custom hooks.
+
+4. Organize Pages by Functionality: Group related pages and components to maintain a clean and scalable structure.
+
+5. Follow Tamagui Styling: Leverage Tamagui's theming and performance optimizations for consistent design.
