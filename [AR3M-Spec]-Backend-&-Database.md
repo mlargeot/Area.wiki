@@ -12,7 +12,18 @@
 ---
 ## Backend - Trigger of events
 
-Multiples ways are available to trigger events such as webhooks or schedule.
+In AR3M project, multiples ways are available to trigger events such as webhooks or schedule.
+
+### Webhooks
+
+For the AR3M project, webhook are used with the following services:
+
+- GitHub -> access informations about repository events (Pull request, issues, assignement, branches...).
+- [Coming soon]
+
+### Schedules
+
+- [Coming soon]
 
 ---
 ## Backend - Architecture
