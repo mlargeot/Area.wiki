@@ -51,5 +51,5 @@ With the actual version of the app, the database is a single table with all user
    - reaction
 
 ---
-Previous page: <br>
+Previous page: [Accessibility](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Accessibility)<br>
 Next page: <br>
