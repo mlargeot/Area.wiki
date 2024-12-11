@@ -107,3 +107,7 @@ context/
 4. Organize Pages by Functionality: Group related pages and components to maintain a clean and scalable structure.
 
 5. Follow Tamagui Styling: Leverage Tamagui's theming and performance optimizations for consistent design.
+
+---
+Previous page: [Home](https://github.com/mlargeot/Area/wiki)<br>
+Next page: [Get started]()<br>
