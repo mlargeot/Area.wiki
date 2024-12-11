@@ -36,7 +36,7 @@ To create a reaction based on an existing **service**, you'll need to modify the
 - `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.service.ts`
 - `backend/src/reactions/reactions.service.ts`
 
-#### Creating Your Reaction *Service*
+#### **Creating Your Reaction *Service***
 
 Inside the `r_${SERVICE_NAME}.service.ts` file, you will find a class with the following structure:
 
@@ -67,7 +67,7 @@ async sendMessageToWebhook(params: { url: string; content: string }) {
 
 You can then implement the logic for your reaction inside this method.
 
-#### Adding the Reaction to the Reactions List
+#### **Adding the Reaction to the Reactions List**
 
 Now inside the `backend/src/reactions/reactions.service.ts` file, you'll need tom implement your *service* to the registry and add your reaction inside the default reaction list.
 
@@ -80,12 +80,67 @@ private reactionServiceRegistry: Record<string, Function> = {
 
 with the following format: `reaction_name: this.className.serviceName.bind(this.className)`.
 
-For example, with discord services list declared as `private readonly discordServices : ReactionsDiscordService` inside the `ReactionsService` class, and the service `sendMessageToWebhook`, you'll have something looking like this:
+For example, with discord *services* list declared as `private readonly discordServices : ReactionsDiscordService` inside the `ReactionsService` class, and the *service* `sendMessageToWebhook`, you'll have something looking like this:
 
 ```js
 private reactionServiceRegistry: Record<string, Function> = {
     send_webhook_message : this.discordServices.sendMessageToWebhook.bind(this.discordServices)
 }
+```
+
+Finally, you need to implement your reaction inside the reaction list:
+
+```js
+ private defaultReactions: Array<{
+    service: string;
+    reactions: Array<ReactionsDto>;
+  }> = []
+```
+
+Using the following dto's:
+```js
+export class ReactionArgumentDto {
+  name: string;
+  description: string;
+  example: string;
+  required: boolean;
+}
+
+export class ReactionsDto {
+  name: string;
+  description: string;
+  argumentsNumber: number;
+  argumentsExample: ReactionArgumentDto[];
+}
+```
+
+Based on our `send_webhook_message` example, it should look to something like this:
+
+```js
+ private defaultReactions: Array<{
+    service: string;
+    reactions: Array<ReactionsDto>;
+  }> =
+[{
+  service: "discord",
+  reactions: [{
+      name: "send_webhook_message",
+      description: "Send message to the targeted discord webhook.",
+      argumentsNumber: 2,
+      argumentsExample: [{
+          name: "webhook_url",
+          description: "URL of the discord webhook to send message to.",
+          example: "https://discord/webhook/dzkadlzakjdlzakjdlzakjdlzakjd",
+          required: true
+      },
+      {
+          name: "message_content",
+          description: "Content of the message to send.",
+          example: "A new Issue as been assigned.",
+          required: true
+      }],
+  }],
+}]
 ```
 
 ### Create from Scratch
