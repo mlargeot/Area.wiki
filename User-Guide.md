@@ -1,6 +1,45 @@
 # Login
 
-# Profile
+# **Profile**
+
+## User Guide: Login Page for AR3M
+
+The AR3M login page provides a simple and user-friendly way to access your account or create a new one. Here's how to navigate and use the page:
+
+## 1. Sign In with Social Accounts
+
+* At the top of the page, you can see two buttons:
+   * Google (G icon): Click this button to log in using your Google account credentials.
+   * Discord (Discord icon): Click this button to log in using your Discord account credentials.
+Using these options allows for a quick and secure login without needing to remember additional passwords.
+
+## 2. Sign In with Email and Password
+
+* Below the "OR CONTINUE WITH" section, you can enter your login credentials:
+   * Email: Input the email address you used to register your account.
+   * Password: Input the corresponding password.
+
+Once your details are entered, click the "Sign In" button to access your account.
+
+## 3. Sign In with Email and Password
+
+* If you can’t remember your password, click the "Forgotten Password?" link.
+* You will be directed to a password recovery page where you can:
+   * Enter your registered email.
+   * Follow the instructions sent to your email to reset your password.
+
+This ensures that you can regain access to your account securely.
+
+
+## 4. Create a New Account (Sign Up)
+
+* If you don’t have an AR3M account, scroll to the bottom of the page.
+* Click the "Sign Up" link to be redirected to the registration page.
+* On the registration page, you can create a new account by providing the required information, such as:
+   * Email
+   * Password
+
+Once registered, you can log in using the new credentials.
 
 # Applet Management
 
