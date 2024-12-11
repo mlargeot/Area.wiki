@@ -11,6 +11,9 @@
 
 ---
 ## Backend - Trigger of events
+
+Multiples ways are available to trigger events such as webhooks or schedule.
+
 ---
 ## Backend - Architecture
 ---
@@ -25,6 +28,7 @@ With the actual version of the app, the database is a single table with all user
 - email: Email of the user.
 - password: Password of the user (encrypted)
 - providers: List of object containing required access to services accessible via OAuth2
+   - service
    - accessToken
    - refreshToken
    - accountId
