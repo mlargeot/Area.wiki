@@ -92,4 +92,10 @@ If you want to modify one of you action/reaction just click on it, and modify wh
 
 ### saving or discarding the draft
 
-When you finished configuring your applet, you can hit the save button
+When you finished configuring your applet, you can hit the save button  
+  
+![image](https://github.com/user-attachments/assets/71044488-dcda-46cd-a8c1-6362c5a02e3b)  
+  
+Or use the discard Button to start from scratch  
+  
+![image](https://github.com/user-attachments/assets/e3fb045e-f2fd-4299-bc7c-c94fff5cfdd1)
