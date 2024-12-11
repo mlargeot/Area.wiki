@@ -9,4 +9,4 @@
 - [AR3M Integration]()
    - [Backend](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend)
    - [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)
-   - [userGuide](https://github.com/mlargeot/Area/wiki/userGuide)
+   - [userGuide](https://github.com/mlargeot/Area/wiki/user Guide)
