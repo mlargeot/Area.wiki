@@ -52,4 +52,4 @@ With the actual version of the app, the database is a single table with all user
 
 ---
 Previous page: [Accessibility](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Accessibility)<br>
-Next page: [Backend Integration](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend)<br>
+Next page: [Backend integration](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend)<br>
