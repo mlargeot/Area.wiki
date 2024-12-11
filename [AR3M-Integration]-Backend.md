@@ -2,81 +2,106 @@
   <img src="https://github.com/user-attachments/assets/f92370ae-196c-437a-8437-972641222206" width="400" alt="logo"/>
 </div>
 
-# Backend integration
-## Table of content
+# Backend Integration
+
+## Table of Contents
 
 - [Services](#services)
-    - [Add new service](#add-new-service)
+  - [Add a New Service](#add-a-new-service)
 - [Actions](#actions)
-    - [Create from existing service](#create-from-existing-service-1)
-    - [Create from scratch](#create-from-scratch-1)
+  - [Create from an Existing Service](#create-from-an-existing-service)
+  - [Create from Scratch](#create-from-scratch)
 - [Reactions](#reactions)
-    - [Create from existing service](#create-from-existing-service-2)
-    - [Create from scratch](#create-from-scratch-2)
+  - [Create from an Existing Service](#create-from-an-existing-service-1)
+  - [Create from Scratch](#create-from-scratch-1)
+
 
 ## Services
-### Add new service
+### Add a New Service
+
 
 ## Actions
-### Create from existing service
-### Create from scratch
+### Create from an Existing Service
+### Create from Scratch
+
 
 ## Reactions
 
-> **Note**: The term **service** used in the titles refers to the services (applications) involved in the reactions (e.g., GitHub, Spotify). In the context of the code, however, the term *service* refers to a set of utility functions (e.g., `sendMessageToWebhook()`).
+> **Note**: The term **service** in the titles refers to the services (applications) used in the reactions (e.g., GitHub, Spotify). In the code context, however, the term *service* refers to a set of utility functions (e.g., `sendMessageToWebhook()`).
 
-### Create from existing service
+### Create from an Existing Service
 
-To create a reaction based on existing **service** you'll need to modify two files:
+To create a reaction based on an existing **service**, you'll need to modify the following files:
 
 - `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.service.ts`
 - `backend/src/reactions/reactions.service.ts`
 
-#### Create your reaction *service*
+#### Creating Your Reaction *Service*
 
-Inside the file `r_${SERVICE_NAME}.service.ts` you'll find a class with the following name:
+Inside the `r_${SERVICE_NAME}.service.ts` file, you will find a class with the following structure:
 
-```js
-// This example uses discord as service name
+```typescript
+// This example uses "discord" as the service name
 @Injectable()
 export class ReactionsDiscordService {
 }
 ```
 
-Add your *service* inside the class with the following pattern:
+Add your new *service* method within this class using the following pattern:
 
-```js
+```typescript
 async serviceName(params: {}) {
     const {} = params;
     return;
 }
 ```
 
-You can put any parameter inside the `params` field, for example:
+For example, you can define parameters inside the `params` object like this:
 
-```js
-async sendMessageToWebhook(params: {url: string; content: string}) {
+```typescript
+async sendMessageToWebhook(params: { url: string; content: string }) {
     const { url, content } = params;
     return;
 }
 ```
 
-Then it's up to you to develop the logic of your reaction inside your *service*.
+You can then implement the logic for your reaction inside this method.
 
-#### Add the reaction inside the reactions list
+#### Adding the Reaction to the Reactions List
 
- 
+Now inside the `backend/src/reactions/reactions.service.ts` file, you'll need tom implement your *service* to the registry and add your reaction inside the default reaction list.
 
-### Create from scratch
+To add your *service* inside the registry, you need to add it to: 
 
-#### Creating necessary files
-To create reactions on a new **service**, you'll need to create a directory with your service name inside the following one: `backend/src/reactions/`.
+```js
+private reactionServiceRegistry: Record<string, Function> = {
+}
+```
 
-Once done, create the following files inside your directory:
+with the following format: `reaction_name: this.className.serviceName.bind(this.className)`.
+
+For example, with discord services list declared as `private readonly discordServices : ReactionsDiscordService` inside the `ReactionsService` class, and the service `sendMessageToWebhook`, you'll have something looking like this:
+
+```js
+private reactionServiceRegistry: Record<string, Function> = {
+    send_webhook_message : this.discordServices.sendMessageToWebhook.bind(this.discordServices)
+}
+```
+
+### Create from Scratch
+
+#### Creating Necessary Files
+
+To create reactions for a new **service**, you need to create a directory named after your service inside the following path: `backend/src/reactions/`.
+
+Once the directory is created, add the following files:
 
 - `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.service.ts`
 - `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.module.ts`
 
+Define the logic for your service in these files as described above.
+
 ---
-Previous page: <br>
-Next page: [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)<br>
+
+**Previous page:**  
+**Next page:** [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)
