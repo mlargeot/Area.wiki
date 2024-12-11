@@ -58,7 +58,7 @@ to choose an action or reaction you just have to click on the corresponding butt
 * the reaction button
   
 ![image](https://github.com/user-attachments/assets/b97865c1-bf28-4374-aeb3-1aef37f0c45f)  
-  
+
 ### choosing the service
 
 when choosing an action or reaction the first step is to select which service you want to interact with:  
@@ -82,12 +82,14 @@ Once you are done, just hit the save button.
   
 ![image](https://github.com/user-attachments/assets/e9ae1d27-5b25-4658-9186-41bf85c49003)  
 
-
-
 ### modifying an action or reaction
+
+If you want to modify one of you action/reaction just click on it, and modify what you want.
+
+>  
+>WIP  
+>  
 
 ### saving or discarding the draft
 
-## Viewing all your Applets
-
-## Modifying an existing Applet
+When you finished configuring your applet, you can hit the save button
