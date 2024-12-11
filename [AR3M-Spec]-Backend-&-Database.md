@@ -16,10 +16,11 @@ In AR3M project, multiples ways are available to trigger events such as webhooks
 
 ### Webhooks
 
-For the AR3M project, webhook are used with the following services:
+| Service                          | Usage                                                                                          |
+|----------------------------------|------------------------------------------------------------------------------------------------|
+| <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50"> | Access information about repository events (Pull requests, issues, assignments, branches, etc.). |
+| <img src="https://via.placeholder.com/50" width="50">       | [Coming soon]                                                                                 |
 
-- GitHub -> access informations about repository events (Pull request, issues, assignement, branches...).
-- [Coming soon]
 
 ### Schedules
 
