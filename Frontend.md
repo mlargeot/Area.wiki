@@ -109,5 +109,5 @@ context/
 5. Follow Tamagui Styling: Leverage Tamagui's theming and performance optimizations for consistent design.
 
 ---
-Previous page: [Home](https://github.com/mlargeot/Area/wiki)<br>
-Next page: [Get started]()<br>
+Previous page: [Backend](https://github.com/mlargeot/Area/wiki)<br>
+Next page: [Home](https://github.com/mlargeot/Area/wiki)<br>
