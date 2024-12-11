@@ -32,7 +32,40 @@ To create a reaction based on existing **service** you'll need to modify two fil
 - `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.service.ts`
 - `backend/src/reactions/reactions.service.ts`
 
-####
+#### Create your reaction *service*
+
+Inside the file `r_${SERVICE_NAME}.service.ts` you'll find a class with the following name:
+
+```js
+// This example uses discord as service name
+@Injectable()
+export class ReactionsDiscordService {
+}
+```
+
+Add your *service* inside the class with the following pattern:
+
+```js
+async serviceName(params: {}) {
+    const {} = params;
+    return;
+}
+```
+
+You can put any parameter inside the `params` field, for example:
+
+```js
+async sendMessageToWebhook(params: {url: string; content: string}) {
+    const { url, content } = params;
+    return;
+}
+```
+
+Then it's up to you to develop the logic of your reaction inside your *service*.
+
+#### Add the reaction inside the reactions list
+
+ 
 
 ### Create from scratch
 
@@ -46,4 +79,4 @@ Once done, create the following files inside your directory:
 
 ---
 Previous page: <br>
-Next page: <br>
+Next page: [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)<br>
