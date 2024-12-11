@@ -132,6 +132,12 @@ sudo docker-compose down -v
 docker-compose down -v
 ```
 
+## build the apk
+```powershell
+cd frontend && npm run prebuild
+cd android && ./gradlew :app:assembleRelease
+```
+
 ---
 Previous page: [Home](https://github.com/mlargeot/Area/wiki)<br>
 Next page: [Get started]()<br>
