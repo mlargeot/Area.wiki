@@ -17,6 +17,7 @@
 - [Stop and Remove the Project](#stop-and-remove-the-project)
     - [Linux / macOS](#linux--macOS-1)
     - [Windows (Command Prompt or PowerShell)](#windows-command-prompt-or-powershell-1)
+- [Build the APK](#build-the-apk)
 
 ## Prerequisites
 
@@ -132,7 +133,7 @@ sudo docker-compose down -v
 docker-compose down -v
 ```
 
-## build the apk
+## Build the APK
 ```powershell
 cd frontend && npm run prebuild
 cd android && ./gradlew :app:assembleRelease
