@@ -137,7 +137,10 @@ docker-compose down -v
 ```powershell
 cd frontend && npm run prebuild
 cd android && eas build --platform android
+```
+
 alternatively if you want to build it by hand :
+```powershell
 cd frontend && npm run prebuild
 cd android && ./gradlew :app:assembleRelease
 ```
