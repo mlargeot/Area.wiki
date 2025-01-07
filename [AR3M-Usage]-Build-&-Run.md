@@ -134,7 +134,7 @@ docker-compose down -v
 ```
 
 ## Build the APK
-```powershell
+```bash
 cd frontend && npm run prebuild
 cd android && eas build --platform android
 ```
