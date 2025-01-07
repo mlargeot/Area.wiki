@@ -140,7 +140,7 @@ cd android && eas build --platform android
 ```
 
 alternatively if you want to build it by hand :
-```powershell
+```bash
 cd frontend && npm run prebuild
 cd android && ./gradlew :app:assembleRelease
 ```
