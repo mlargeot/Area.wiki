@@ -2,7 +2,7 @@
 - [AR3M usage](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Introduction)
    - [Introduction](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Introduction)
    - [Build & run](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Build-&-Run)
-   - [Get started](https://github.com/mlargeot/Area/wiki/user-Guide)
+   - [Get started](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Get-started)
 - [AR3M specifications](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Technical-Stack)
    - [Technical Stack](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Technical-Stack)
    - [Accessibility](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Accessibility)
