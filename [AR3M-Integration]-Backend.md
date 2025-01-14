@@ -1,3 +1,4 @@
+
 <div style="text-align:center">
   <img src="https://github.com/user-attachments/assets/f92370ae-196c-437a-8437-972641222206" width="400" alt="logo"/>
 </div>
@@ -12,8 +13,6 @@
   - [Create from an Existing Service](#create-from-an-existing-service)
   - [Create from Scratch](#create-from-scratch)
 - [Reactions](#reactions)
-  - [Create from an Existing Service](#create-from-an-existing-service-1)
-  - [Create from Scratch](#create-from-scratch-1)
 
 ---
 
@@ -39,66 +38,151 @@ Refer to the instructions in the [Reactions](#reactions) section for guidance on
 
 ## Reactions
 
-> **Note**: The term **service** in this context refers to external applications (e.g., GitHub, Spotify). Within the code, it refers to utility functions (e.g., `sendMessageToWebhook()`).
+### Create a Reaction from Scratch
 
-### Create from an Existing Service
+> **Note:** If you want to add a reaction from an existing service, only the steps marked with ♻️ need to be followed.
 
-To create a reaction based on an existing service, modify the following files:
+#### Step 1: Create the Reaction File
 
-- `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.service.ts`
-- `backend/src/reactions/reactions.service.ts`
+> **Note**: If necessary, make sure to implement the required service and authentication before creating your reaction.
 
-#### **Creating Your Reaction Service**
+1. Navigate to `backend/src/automation/services`.
+2. Create a file named `{service}.reaction.service.ts`.
+3. In this file, define a class for your reactions.
 
-Inside the `r_${SERVICE_NAME}.service.ts` file, you will find a class structured like this:
+**Example**:
+
+```typescript
+import { Injectable } from '@nestjs/common';
+import { HttpService } from '@nestjs/axios';
+
+// Example: Using the GitHub service
+@Injectable()
+export class ReactionsGithubService {
+    constructor(private readonly httpService: HttpService) {}
+}
+```
+
+---
+
+#### Step 2: Import the Service File
+
+1. Open the `backend/src/automation/automation.module.ts` file.
+2. Import your reaction class and add it to the `providers` list.
+
+**Example**:
+
+```typescript
+// Import your reaction class
+import { ReactionsGithubService } from 'src/automation/services/github.reaction.service';
+
+@Module({
+    providers: [
+        // Add your reaction class to the providers list
+        ReactionsGithubService,
+    ],
+    controllers: [],
+    imports: [],
+    exports: []
+})
+export class AutomationModule {}
+```
+
+---
+
+#### ♻️ Step 3: Create the Reaction
+
+In the `{service}.reaction.service.ts` file, add your reaction method using the following format:
 
 ```typescript
 @Injectable()
-export class Reactions${SERVICE_NAME}Service {
+export class ReactionsGithubService {
+    constructor(private readonly httpService: HttpService) {}
+
+    async reactionName(userId: string, params: {}) {
+        // Implementation of the reaction
+    }
 }
 ```
 
-Add a new service method within this class using the following pattern:
+##### Guidelines:
+
+- The reaction **must** be asynchronous.
+- The reaction **must** accept two parameters:
+    - `userId`: Useful for retrieving authorization tokens or user data from the database.
+    - `params`: A JSON object containing the parameters required to execute the reaction (e.g., `params: { url: string, content: string }`).
+
+> **Note**: Follow the provided format for the reaction method arguments.
+
+---
+
+#### Step 4: Add the Reaction to the Registry
+
+1. Open the `backend/src/automation/services/default.reaction.service.ts` file.
+2. Perform the following steps:
+
+##### 1. Import the Reaction Class
+
+**Example**:
 
 ```typescript
-async serviceName(params: {}) {
-    const {} = params;
-    return;
+// Import your reaction service class
+import { ReactionsGithubService } from './github.reaction.service';
+
+@Injectable()
+export class ReactionsService {
+    constructor(
+        // Add your class to the constructor
+        private readonly githubService: ReactionsGithubService
+    ) {}
 }
 ```
 
-For example:
+##### ♻️ 2. Add the Reaction to the Registry
 
-```typescript
-async sendMessageToWebhook(params: { url: string; content: string }) {
-    const { url, content } = params;
-    return;
-}
-```
+Add your reaction to the `reactionServiceRegistry` to enable execution based on the reaction name.
 
-Implement your reaction logic inside this method.
-
-#### **Adding the Reaction to the Reactions List**
-
-Inside the `backend/src/reactions/reactions.service.ts` file:
-
-1. Add your service to the reaction registry:
+**Example**:
 
 ```typescript
 private reactionServiceRegistry: Record<string, Function> = {
-    reaction_name: this.className.serviceName.bind(this.className),
+    // Add your reaction to the available reactions list
+    reaction_name: this.githubService.reactionName.bind(this.githubService)
 };
 ```
 
-For example, using `sendMessageToWebhook` for the Discord service:
+##### ♻️ 3. Add Reaction Details to the Default List
+
+Include the details of your reaction in the `defaultReactions` array.
+
+###### Data Format:
 
 ```typescript
-private reactionServiceRegistry: Record<string, Function> = {
-    send_webhook_message: this.discordServices.sendMessageToWebhook.bind(this.discordServices),
-};
+// List of reactions
+private defaultReactions: Array<{
+    service: string;
+    reactions: Array<ReactionsDto>;
+}> = [];
+
+// Reaction details
+export class ReactionsDto {
+    name: string;
+    description: string;
+    argumentsNumber: number;
+    argumentsExample: ReactionArgumentDto[];
+}
+
+// Arguments
+export class ReactionArgumentDto {
+    name: string;
+    description: string;
+    example: string;
+    type: string;
+    required: boolean;
+}
 ```
 
-2. Implement your reaction inside the default reaction list:
+###### Example:
 
 ```typescript
 private defaultReactions: Array<{
@@ -106,46 +190,28 @@ private defaultReactions: Array<{
     reactions: Array<ReactionsDto>;
 }> = [
     {
-        service: "discord",
+        service: "Github",
         reactions: [
             {
-                name: "send_webhook_message",
-                description: "Send a message to the targeted Discord webhook.",
-                argumentsNumber: 2,
+                name: "reaction_name",
+                description: "Description of the reaction.",
+                argumentsNumber: 1,
                 argumentsExample: [
                     {
-                        name: "webhook_url",
-                        description: "URL of the Discord webhook to send the message to.",
-                        example: "https://discord/webhook/example",
-                        required: true,
-                    },
-                    {
-                        name: "message_content",
-                        description: "Content of the message to send.",
-                        example: "A new issue has been assigned.",
-                        required: true,
-                    },
-                ],
-            },
-        ],
-    },
+                        name: "argument",
+                        description: "Description of the argument.",
+                        example: "Example value for the argument",
+                        type: "string",
+                        required: true
+                    }
+                ]
+            }
+        ]
+    }
 ];
 ```
 
-### Create from Scratch
-
-#### Creating Necessary Files
-
-To create reactions for a new service, create a directory named after your service in `backend/src/reactions/`.
-
-Add the following files:
-
-- `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.service.ts`
-- `backend/src/reactions/${SERVICE_NAME}/r_${SERVICE_NAME}.module.ts`
-
-Define the logic for your service in these files, following the patterns described above.
-
 ---
 
-Previous page: [Backend & Database](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Backend-&-Database)<br>
-Next page: [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)<br>
+Previous page: [Backend & Database](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Backend-&-Database)  
+Next page: [Frontend](https://github.com/mlargeot/Area/wiki/Frontend)
