@@ -19,13 +19,15 @@
 
 ### **Add a New Service**
 
-To add a new service, follow the steps in the [[Actions](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend/_edit#actions)](#actions) or [[Reactions](https://github.com/mlargeot/Area/wiki/%5BAR3M-Integration%5D-Backend/_edit#reactions)](#reactions) sections based on your requirement.
+Coming soon.
 
 ---
 
 ## **Actions**
 
 ### **Create from Scratch**
+
+> **Note**: if you want to create an action from an existing service, only the steps marked with ♻️ need to be followed.
 
 #### **Step 1: Create the Action File**
 
@@ -75,7 +77,7 @@ export class AutomationModule {}
 
 ---
 
-#### **Step 3: Create the Action**
+#### ♻️ **Step 3: Create the Action**
 
 An action must include the following components:
 
@@ -87,7 +89,7 @@ An action must include the following components:
 
 ---
 
-##### **Step 3.1: Create the Initialization Service**
+##### ♻️ **Step 3.1: Create the Initialization Service**
 
 The initialization service validates action parameters and ensures the action can be set up.
 
@@ -109,7 +111,7 @@ export class ActionsGithubService {
 
 ---
 
-##### **Step 3.2: Create the Triggering Service**
+##### ♻️ **Step 3.2: Create the Triggering Service**
 
 ###### **Triggering via Webhook**
 
@@ -165,7 +167,7 @@ export class ActionsGithubService {
 
 ---
 
-#### **Step 4: Add the Action to the Registry**
+#### ♻️ **Step 4: Add the Action to the Registry**
 
 1. Open:  
    `backend/src/automation/services/default.action.service.ts`.
@@ -267,7 +269,7 @@ export class AutomationModule {}
 
 ---
 
-#### **Step 3: Add the Reaction Logic**
+#### ♻️ **Step 3: Add the Reaction Logic**
 
 Add the reaction method in `{service}.reaction.service.ts`:
 
@@ -284,7 +286,7 @@ export class ReactionsGithubService {
 
 ---
 
-#### **Step 4: Register the Reaction**
+#### ♻️ **Step 4: Register the Reaction**
 
 1. Open:  
    `backend/src/automation/services/default.reaction.service.ts`.
