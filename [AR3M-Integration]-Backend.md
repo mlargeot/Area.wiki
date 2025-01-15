@@ -228,6 +228,8 @@ private defaultActions: Array<{ service: string; actions: Array<ActionsDto> }> =
 
 ### **Create from Scratch**
 
+> **Note**: if you want to create a reaction from an existing service, only the steps marked with ♻️ need to be followed.
+
 #### **Step 1: Create the Reaction File**
 
 1. Navigate to:  
