@@ -16,15 +16,20 @@ In AR3M project, multiples ways are available to trigger events such as webhooks
 
 ### Webhooks
 
-| Service                          | Usage                                                                                          |
-|----------------------------------|------------------------------------------------------------------------------------------------|
-| <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50"> | Access information about repository events (Pull requests, issues, assignments, branches, etc.). |
-| <img src="https://via.placeholder.com/50" width="50">       | [Coming soon]                                                                                 |
+Service | Usage
+-- | --
+<img src="https://github.com/user-attachments/assets/1a607ff1-d938-4463-a80b-a23422923b67" width="50"> | Access information about repository events (Pull requests, issues, assignments, branches, etc.).
+<img src="https://github.com/user-attachments/assets/93976c39-1373-456e-88c5-ff8a35d5a0f8" width="50"> | Monitor Twitch events such as live streams, new followers, or subscriptions.
 
 
-### Schedules
+### Schedule
 
-- [Coming soon]
+Service | Usage
+-- | --
+<img src="https://github.com/user-attachments/assets/52c9de3c-6640-4b3f-b5cd-00b8f6164708" width="50"> | Schedule tasks based on Spotify events such as new releases or playlists updates.
+<img src="https://github.com/user-attachments/assets/2b81fbb9-021f-4e0a-af49-67eec2237c91" width="50"> | Automate actions based on League of Legends in-game events or statistics.
+<img src="https://www.iconpacks.net/icons/2/free-youtube-logo-icon-2431-thumb.png" width="50"> | Trigger scheduled tasks for YouTube events like new uploads or channel analytics.
+<img src="https://github.com/user-attachments/assets/92ccebc9-c894-4350-bd7d-cb9e67cbe906" width="50"> | Automate workflows with Outlook calendar events, emails, or tasks.
 
 ---
 ## Backend - Architecture
