@@ -56,4 +56,4 @@ For more developer-oriented documentation, refer to the following resources:
 
 ---
 
-Next page: [Build & Run](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Build-&-Run)
+Next page: [Introduction](https://github.com/mlargeot/Area/wiki/%5BAR3M-Usage%5D-Introduction)
