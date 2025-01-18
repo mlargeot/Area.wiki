@@ -33,7 +33,7 @@ Service | Usage
 
 ---
 
-## Backend Architecture
+## Backend - Architecture
 
 The backend of the AR3M project is built with **NestJS**, a progressive Node.js framework, providing scalability, modularity, and extensibility. It handles various responsibilities, including user management, OAuth integration, triggering mechanisms (webhooks and scheduled tasks), and dynamic action/reaction execution.
 
