@@ -142,26 +142,77 @@ src/
     
 
 ---
+
 ## Database - Architecture
 
-With the actual version of the app, the database is a single table with all users data inside. 
+The AR3M application uses **MongoDB** as its database, structured to store user information, applets (action/reaction pairs), and logs for tracking activity and debugging purposes.
 
-![image](https://github.com/user-attachments/assets/c11043e9-454f-4ac6-a635-1357a6b3648f)
+### Key Tables
 
-- userId: Id of the user.
-- username: Username of the user.
-- email: Email of the user.
-- password: Password of the user (encrypted)
-- providers: List of object containing required access to services accessible via OAuth2
-   - service
-   - accessToken
-   - refreshToken
-   - accountId
-- applets: List of the user's combinations of action/reaction.
-   - appletId
-   - userId
-   - action
-   - reaction
+#### **1. User Table**
+
+The `users` table stores all user-related information, including authentication details, OAuth tokens, and applets.
+
+**Schema Overview:**
+
+| Field       | Type              | Description                                                                        |
+| ----------- | ----------------- | ---------------------------------------------------------------------------------- |
+| `_id`       | `ObjectId`        | Unique identifier for each user.                                                   |
+| `username`  | `string`          | Username of the user.                                                              |
+| `email`     | `string`          | Email address of the user.                                                         |
+| `password`  | `string` (hashed) | Encrypted password for the user.                                                   |
+| `providers` | `array`           | List of connected services via OAuth. Contains:                                    |
+|             |                   | - `service`: Name of the connected service (e.g., GitHub, Spotify).                |
+|             |                   | - `accessToken`: OAuth token for API access.                                       |
+|             |                   | - `refreshToken`: Token for renewing access.                                       |
+|             |                   | - `accountId`: Unique account ID in the external service.                          |
+| `applets`   | `array`           | List of applets configured by the user. Contains:                                  |
+|             |                   | - `appletId`: Unique identifier for the applet.                                    |
+|             |                   | - `userId`: ID of the user who owns the applet.                                    |
+|             |                   | - `action`: Configuration for the action, including service, name, and params.     |
+|             |                   | - `reaction`: Configuration for the reaction, including service, name, and params. |
+|             |                   | - `active`: Boolean indicating if the applet is active.                            |
+|             |                   | - `metadata`: Stores trigger-related data (e.g., webhook details, counters).       |
+
+---
+
+#### **2. Log Table**
+
+The `logs` table records detailed information about applet executions, errors, and other significant events in the application.
+
+**Schema Overview:**
+
+|Field|Type|Description|
+|---|---|---|
+|`userId`|`string`|ID of the user associated with the log entry.|
+|`name`|`string`|Name of the action/reaction being logged.|
+|`status`|`string`|Status of the logged event (e.g., "success", "failure").|
+|`timestamp`|`Date`|Timestamp when the log entry was created.|
+|`details`|`string`|Optional field to store additional information about the event.|
+
+**Example Log Entry:**
+
+```json
+{
+  "userId": "677cfb9256ba791dd352cecc",
+  "name": "send_comment_to_issue",
+  "status": "success",
+  "timestamp": "2025-01-10T14:30:00.000Z",
+  "details": "Comment successfully posted to GitHub issue."
+}
+```
+
+---
+
+### Data Flow
+
+1. **Users Table:**  
+    Stores all applet and OAuth information, enabling dynamic and personalized user workflows.
+2. **Logs Table:**  
+    Logs every execution, providing visibility into the system's behavior for debugging and reporting.
+
+This two-table structure provides a solid foundation for AR3M's dynamic and extensible architecture. Future updates can expand on this with additional tables for analytics, reporting, or advanced user management.
+
 
 ---
 Previous page: [Accessibility](https://github.com/mlargeot/Area/wiki/%5BAR3M-Spec%5D-Accessibility)<br>
