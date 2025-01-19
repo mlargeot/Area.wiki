@@ -96,7 +96,16 @@ Our app uses some style and colors that breaks the visual appreciation of the fo
 
 In our app each block of text is inside a separate flex element itself in a flex view, so even if the text spacing is tinkered with it should not lose any functionality.
 
- 
+> 1.4.13  
+> Content on Hover or Focus  
+> Where receiving and then removing pointer hover or keyboard focus triggers additional content to become visible and then hidden, the following are true:  
+>  
+> Dismissible: A mechanism is available to dismiss the additional content without moving pointer hover or keyboard focus, unless the additional content communicates an input error or does not obscure or replace other content;  
+>  
+> Hoverable: If pointer hover can trigger the additional content, then the pointer can be moved over the additional content without the additional content disappearing;  
+>  
+> Persistent: The additional content remains visible until the hover or focus trigger is removed, the user dismisses it, or its information is no longer valid.  
+
 
 
 
