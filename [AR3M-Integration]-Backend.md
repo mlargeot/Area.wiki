@@ -17,7 +17,7 @@
 
 ## **Services**
 
-### **Adding a New Service**
+### **Add a New Service**
 
 If you want to integrate a new service, you'll typically need to create a provider that handles OAuth2 token retrieval (access and refresh tokens). These tokens will allow you to make authenticated API requests using the `Bearer token`.
 
