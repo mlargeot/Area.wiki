@@ -110,14 +110,82 @@ In our app each block of text is inside a separate flex element itself in a flex
 >  
 > Persistent: The additional content remains visible until the hover or focus trigger is removed, the user dismisses it, or its information is no longer valid.  
 
+Our content is Hoverable and Persistent but some of it is not Dismissible without moving the cursor as it is in the form of an alert.
 
+## Principle 2 – Operable
 
+### Guideline 2.1 – Keyboard Accessible
 
+> 2.1.1  
+> Keyboard  
+> All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes, except where the underlying function requires input that depends on the path of the user's movement and not just the endpoints.
 
+All the functionality of our app can be triggered with the enter key as we uses only buttons and input fields
+
+### Guideline 2.3 – Seizures and Physical Reactions
+
+> 2.3.2  
+> Three Flashes  
+> Web pages do not contain anything that flashes more than three times in any one second period.
+
+the only thing that would cause that if is the user change themes really fast
+
+> 2.3.3  
+> Animation from Interactions  
+> Motion animation triggered by interaction can be disabled, unless the animation is essential to the functionality or the information being conveyed.
+
+we did not dive into this specific point, but our ui library may permit it.
+
+### Guideline 2.4 – Navigable
+
+> 2.4.1  
+> Bypass Blocks  
+> A mechanism is available to bypass blocks of content that are repeated on multiple Web pages.
+
+see answer to 1.3.6 (tldr: no mechanism but designed to not be necessary)
+
+> 2.4.2  
+> Page Titled  
+> Web pages have titles that describe topic or purpose.
+
+They do
+
+> 2.4.3  
+> Focus Order  
+> If a Web page can be navigated sequentially and the navigation sequences affect meaning or operation, focusable components receive focus in an order that preserves meaning and operability.
+
+Each intractable element will redirect to a new page with only the purpose of that element thus making the navigation smooth.
+
+> 2.4.5  
+> Multiple Ways  
+> More than one way is available to locate a Web page within a set of Web pages except where the Web Page is the result of, or a step in, a process.
+
+Every page is always accessible through a sidebar that is always visible
+
+> 2.4.6  
+> Headings and Labels  
+> Headings and labels describe topic or purpose.
+
+We don't use the label component outside of it's purpose
+
+> 2.4.7  
+> Focus Visible  
+> Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible.
+
+Except for sometimes low contrast focus, it is never hindered
+
+> 2.4.8  
+> Location  
+> Information about the user's location within a set of Web pages is available.
+
+the position of the user is always visible in a sidebar.
 
 ## list of non applicable guidelines to our app:
 
-1. all media related guidelines: we don't have any media in our app (images, videos and audio)
+1. all media related guidelines: we don't have any media in our app (images, videos and audio).
+2. all timing related guidelines: our app doesn't limit time in any of it's functionality.
+3. keyboard shortcut related guidelines: our app doesn't have any kind of shortcut
+4. link related guidelines: we don't redirect to anything other than our app or authentication services
 
 
 
