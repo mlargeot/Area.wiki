@@ -17,9 +17,95 @@
 
 ## **Services**
 
-### **Add a New Service**
+### **Adding a New Service**
 
-Coming soon.
+If you want to integrate a new service, you'll typically need to create a provider that handles OAuth2 token retrieval (access and refresh tokens). These tokens will allow you to make authenticated API requests using the `Bearer token`.
+
+---
+
+#### **Step 1: Create an OAuth App**
+Depending on how each service operates, you must create an **OAuth App** that will provide access and refresh tokens based on the selected scopes. Since each service has its own procedure, refer to its official documentation for guidance on creating an OAuth app.
+
+After creating the app, retrieve the following credentials:
+- `ClientId`
+- `ClientSecret`
+
+Add these credentials to the following environment files:  
+- `env/back.env`  
+- `backend/.env`  
+
+Use the format below:  
+```env
+SERVICENAME_CLIENT_ID=your_client_id
+SERVICENAME_CLIENT_SECRET=your_client_secret
+```
+
+---
+
+#### **Step 2: Create the Provider File**
+1. Navigate to the directory:  
+   `backend/src/auth/services`.  
+2. Create a new file named:  
+   `{service}-provider.service.ts`.  
+3. Define a class for the provider with your service-specific configuration.
+
+---
+
+#### **Example:**
+```typescript
+import { HttpException, HttpStatus, Injectable } from '@nestjs/common';
+import { ProviderService, ProviderConfig } from './interfaces/provider.interface';
+import { ProviderDto } from '../dto/provider-dto';
+import axios from 'axios';
+import * as qs from 'qs';
+
+@Injectable()
+export class ServicenameService implements ProviderService {
+  config: ProviderConfig = {
+    clientId: process.env.SERVICENAME_CLIENT_ID,
+    clientSecret: process.env.SERVICENAME_CLIENT_SECRET,
+    authorizationEndpoint: 'link_to_authorization_endpoint',
+    scopes: ['scopesneeded'], // Replace with your required scopes
+  };
+}
+```
+This template demonstrates how to define the basic structure of a provider class. Modify the `authorizationEndpoint` and `scopes` according to your service's requirements. Ensure your implementation aligns with the service's API documentation.
+
+---
+
+#### **Step 3: Create exchange token method**
+1. Create following prototype of the function:
+```typescript
+async exchangeCode(code: string): Promise<ProviderDto> {}
+```
+
+2. Implement retreive token.  
+Each service as a different way to retreive token (POST/GET requests, ...). Refers to their official documentation.
+
+3. Retreive and return informations.  
+You have to collect infomations from the token and return them with the following format.
+```typescript
+return {
+    provider: 'servicename',
+    email: 'mail',
+    accessToken: 'access_token',
+    refreshToken: 'refresh_token',
+    accountId: 'userid',
+};
+```
+
+---
+
+#### **Step 4: Register your service**
+1. Got to `backend/src/auth/auth.modules.ts`  
+2. Import your newly created service:
+```typescript
+import { ServicenameService } from './services/servicename-provider.service';
+```
+3. Add it to providers:
+```typescript
+providers: [ServicenameService]
+```
 
 ---
 
