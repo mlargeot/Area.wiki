@@ -180,6 +180,62 @@ Except for sometimes low contrast focus, it is never hindered
 
 the position of the user is always visible in a sidebar.
 
+> 2.4.10  
+> Section Headings  
+> Section headings are used to organize the content.
+
+We don't use heading inside of text, but we should have in some part of the app.
+
+> 2.4.11 / 12 / 13  
+> Focus Appearance  
+
+doesn't meet the contrast requirements as said before.
+
+### Guideline 2.5 – Input Modalities
+
+> 2.5.1  
+> Pointer Gestures  
+> All functionality that uses multipoint or path-based gestures for operation can be operated with a single pointer without a path-based gesture, unless a multipoint or path-based gesture is essential.
+
+all gestures in our app can be done via a simple path, like our slider where we provide single point activation.
+
+> 2.5.2  
+> Pointer Cancellation
+
+pointer cancellation can be achieved by moving the mouse before the up event. 
+
+> 2.5.3  
+> Label in Name  
+> For user interface components with labels that include text or images of text, the name contains the text that is presented visually.
+
+We generate Label using names thanks to our UI library, so a mismatch can't happen.
+
+> 2.5.4  
+> Motion Actuation  
+> Functionality that can be operated by device motion or user motion can also be operated by user interface components and responding to the motion can be disabled to prevent accidental actuation
+
+did not delve too deep into that one, but we shouldn't block any default browser functionality.
+
+> 2.5.5 / 8
+> Target Size (Enhanced)  
+> The size of the target for pointer inputs is at least 44 by 44 CSS pixels
+
+all our buttons have a minimum of 50 x 50 css pixels
+
+> 2.5.6  
+> Concurrent Input Mechanisms  
+> Web content does not restrict use of input modalities available on a platform except where the restriction is essential, required to ensure the security of the content, or required to respect user settings.
+
+we do not limit interaction with our app.
+
+> 2.5.7  
+> Dragging Movements  
+> All functionality that uses a dragging movement for operation can be achieved by a single pointer without dragging, unless dragging is essential or the functionality is determined by the user agent and not modified by the author.
+
+Except for the Pointer Cancellation mechanic (see 2.5.2) we do not use any dragging movements.
+
+### Principle 3 – Understandable
+
 ## list of non applicable guidelines to our app:
 
 1. all media related guidelines: we don't have any media in our app (images, videos and audio).
