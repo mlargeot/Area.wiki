@@ -1,5 +1,8 @@
 # Accessibility standard
 
+This page describes how our app handles each guideline in the WCAG 2.2 ( web content accessibility guidelines ).
+You will find at the end of the document all guidelines that we found to be not pertinent for our app.
+
 ## Principle 1 – Perceivable
 
 ### Guideline 1.1 – Text Alternatives  
