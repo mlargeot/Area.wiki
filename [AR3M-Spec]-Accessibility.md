@@ -1,3 +1,7 @@
+<div style="text-align:center">
+  <img src="https://github.com/user-attachments/assets/f92370ae-196c-437a-8437-972641222206" width="400" alt="logo"/>
+</div>
+
 # Accessibility standard
 
 This page describes how our app handles each guideline in the WCAG 2.2 ( web content accessibility guidelines ).
