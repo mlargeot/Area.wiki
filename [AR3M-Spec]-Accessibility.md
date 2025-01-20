@@ -234,7 +234,128 @@ we do not limit interaction with our app.
 
 Except for the Pointer Cancellation mechanic (see 2.5.2) we do not use any dragging movements.
 
-### Principle 3 – Understandable
+## Principle 3 – Understandable
+
+### Guideline 3.1 – Readable
+
+> 3.1.1 / 2
+> Language of Page / Parts  
+> The default human language of each Web page can be programmatically determined.
+
+our site is only available in English but most of the text content can be changed programmatically so we are just missing the translation and not the means to implement it.
+
+> 3.1.3  
+> Unusual Words  
+> A mechanism is available for identifying specific definitions of words or phrases used in an unusual or restricted way, including idioms and jargon.
+
+We believe that no such unusual words can be found in our application.
+
+> 3.1.4  
+> Abbreviations  
+> A mechanism for identifying the expanded form or meaning of abbreviations is available.
+
+All the abbreviation used in our app are preceded or succeeded by it's explanation.
+
+> 3.1.5  
+> Reading Level  
+> When text requires reading ability more advanced than the lower secondary education level after removal of proper names and titles, supplemental content, or a version that does not require reading ability more advanced than the lower secondary education level, is available.
+
+Did not researched if our text is readable enough, we do not provide alternative such as sign languages or audio description.
+
+> 3.1.6  
+> Pronunciation  
+> A mechanism is available for identifying specific pronunciation of words where meaning of the words, in context, is ambiguous without knowing the pronunciation.
+
+While we do not provide aid to pronunciation we believe that we don't have content that really needs it.
+
+### Guideline 3.2 – Predictable
+
+> 3.2.1  
+> On Focus  
+> When any user interface component receives focus, it does not initiate a change of context.
+
+the app doesn't use change of focus except when navigating between pages
+
+> 3.2.2  
+> On Input  
+> Changing the setting of any user interface component does not automatically cause a change of context unless the user has been advised of the behavior before using the component.
+
+outside of buttons with explicit names no other interface component automatically cause a change of context, the only thing that may lack context is the dark mode slider where we don't give any visual of what the button can do.
+
+> 3.2.3  
+> Consistent Navigation  
+> Navigational mechanisms that are repeated on multiple Web pages within a set of Web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.
+
+navigation link always appear in the same order in every page.
+
+> 3.2.4  
+> Consistent Identification  
+> Components that have the same functionality within a set of Web pages are identified consistently.
+
+components with the same function are the only ones to share a common label.
+
+> 3.2.5  
+> Change on Request  
+> Changes of context are initiated only by user request or a mechanism is available to turn off such changes.
+
+The only time where the context is modified automatically is when the user data has been updated. In that specific scenario it avoid a lot of otherwise confusing behavior of the application.
+
+> 3.2.6  
+> Consistent Help  
+> If a Web page contains any of the following help mechanisms, and those mechanisms are repeated on multiple Web pages within a set of Web pages, they occur in the same order relative to other page content, unless a change is initiated by the user
+
+the page where we provide help has a consistent page order, but we don't provide any other options than self help.
+
+### Guideline 3.3 – Input Assistance
+
+> 3.3.1 / 3  
+> Error Identification / Suggestion  
+> If an input error is automatically detected, the item that is in error is identified and the error is described to the user in text.
+
+We are missing details in some of our error identifications, and we do not provide a way to skip to errors or any other system to detect them.
+
+> 3.3.2  
+> Labels or Instructions  
+> Labels or instructions are provided when content requires user input.
+
+All input fields have labels
+
+> 3.3.5  
+> Help  
+> Context-sensitive help is available.
+
+Most input fields have help attached
+
+> 3.3.7
+> Redundant Entry
+> Information previously entered by or provided to the user that is required to be entered again in the same process is either:  
+> auto-populated, or  
+> available for the user to select.  
+
+we believe that re-entering the information is essential in most of the cases, we could provide select options through.
+
+> 3.3.8 / 9
+> Accessible Authentication (Minimum)  
+> A cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process
+
+robots can swarm our app, it's open bar
+
+## Principle 4 – Robust
+
+### Guideline 4.1 – Compatible
+
+> 4.1.2  
+> Name, Role, Value  
+> For all user interface components (including but not limited to: form elements, links and components generated by scripts), the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies.
+
+while we did not use any techniques to make sure our app is robust enough, we were careful to not use html elements for anything other than their original purpose (such as using a div with bold css as a header).
+
+4.1.3
+Status Messages
+In content implemented using markup languages, status messages can be programmatically determined through role or properties such that they can be presented to the user by assistive technologies without receiving focus.
+
+Did not delve into that specific topic.
+
 
 ## list of non applicable guidelines to our app:
 
@@ -242,7 +363,7 @@ Except for the Pointer Cancellation mechanic (see 2.5.2) we do not use any dragg
 2. all timing related guidelines: our app doesn't limit time in any of it's functionality.
 3. keyboard shortcut related guidelines: our app doesn't have any kind of shortcut
 4. link related guidelines: we don't redirect to anything other than our app or authentication services
-
+5. 3.3.4 > we do not handle legal/financial data
 
 
 
